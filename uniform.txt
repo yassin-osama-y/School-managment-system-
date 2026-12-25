@@ -1,0 +1,11 @@
+ItemID,Name,Price
+R001,School Bag,350
+R002,Pencil Case,60
+R003,School Watch (for the canteen),250
+R004,Summer Uniform,300
+R005,Winter Uniform,450
+R006,School Jacket,400
+R007,Lunch Box,80
+R008,Water Bottle,50
+
+

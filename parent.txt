@@ -1,0 +1,7 @@
+ParentID,Name,Username,Password,PhoneNumber,StudentID
+P002,Ali Ibrahim,ali,ali123,01123456789,S002
+P003,Khaled Mostafa,khaled,khaled123,01234567890,S003
+P004,Samir Fathy,samir,samir123,01098765432,S004
+P005,Adel Nabil,adel,adel123,01187654321,S005
+P006,reda,reda,reda123,01212032112,S006
+P007,ss,ssss,ss,ss,S007

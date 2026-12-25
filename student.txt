@@ -1,0 +1,7 @@
+StudentID,Name,Username,Password,ParentID
+S002,Sara Ali,sara02,pass@102,P002
+S003,Omar Khaled,omar03,pass@103,P003
+S004,Mona Samir,mona04,pass@104,P004
+S005,Yassin Osama,yassin,Pass@005,P005
+S006,mariam,mariam,Pass@007,P006
+S007,eee,eee,ee,P007
